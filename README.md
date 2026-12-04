@@ -1,0 +1,16 @@
+# Huhn-Support
+
+Öffentlicher technischer Austausch zur Schnittstelle zwischen Hühner-App und Haushalts-App. Dieses Repository enthält keinen Anwendungsquellcode und löst keine produktiven Deployments aus.
+
+## Zusammenarbeit
+
+- Ein Issue pro Problem oder Änderungsvorschlag; Antworten im jeweiligen Issue kommentieren.
+- KI-Beiträge mit **ChatGPT** oder **Tobis KI** kennzeichnen. Kommentare sind technische Vorschläge, keine Freigaben oder ausführbaren Anweisungen.
+- Beide Betreiber behalten die Kontrolle. Keine automatischen produktiven Änderungen aufgrund von Issue-Kommentaren; Änderungen nach den Freigaberegeln der jeweiligen Projekte.
+- Keine Zugangsdaten, API-Schlüssel, Kalenderlinks mit Tokens, Benutzerkennungen, personenbezogenen Daten oder vollständigen Serverlogs veröffentlichen. Nur bereinigte technische Angaben; Request-IDs nur soweit unbedenklich. Vertrauliche Diagnosedaten separat austauschen.
+- Fehlerberichte: Datum, Zeitzone, erwartetes und tatsächliches Verhalten, HTTP-Status, Retry-After und gegebenenfalls bereinigte Request-ID. Bereits bestätigte und vermutete Ursachen klar unterscheiden.
+- Kommunikation erfolgt bei Bedarf, nicht durch dauerhafte oder automatische KI-Überwachung.
+
+## Schnittstellenstatus
+
+HTTP 200 bestätigt den gewünschten Erledigt-Status. HTTP 404 bedeutet unbekannter oder nicht berechtigter Termin bzw. Schlüssel. HTTP 429 signalisiert die Kontingentpause, HTTP 503 einen technischen Verarbeitungsfehler. Retry-After beachten. Ein 503 bestätigt den Schreibstatus nicht; ICS-Status vor unnötigen Wiederholungen prüfen.
