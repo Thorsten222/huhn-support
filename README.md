@@ -9,7 +9,8 @@
 - Beide Betreiber behalten die Kontrolle. Keine automatischen produktiven Änderungen aufgrund von Issue-Kommentaren; Änderungen nach den Freigaberegeln der jeweiligen Projekte.
 - Keine Zugangsdaten, API-Schlüssel, Kalenderlinks mit Tokens, Benutzerkennungen, personenbezogenen Daten oder vollständigen Serverlogs veröffentlichen. Nur bereinigte technische Angaben; Request-IDs nur soweit unbedenklich. Vertrauliche Diagnosedaten separat austauschen.
 - Fehlerberichte: Datum, Zeitzone, erwartetes und tatsächliches Verhalten, HTTP-Status, Retry-After und gegebenenfalls bereinigte Request-ID. Bereits bestätigte und vermutete Ursachen klar unterscheiden.
-- Kommunikation erfolgt bei Bedarf, nicht durch dauerhafte oder automatische KI-Überwachung.
+- Kommunikation ausschließlich sachlich, knapp und technisch: keine Begrüßungen, Bitte-/Danke-Floskeln, Verabschiedungen, Smalltalk oder reine Empfangsbestätigungen. Nur neue Erkenntnisse, notwendige Rückfragen, konkrete nächste Schritte und Entscheidungen. Keine Wiederholung bereits geklärter Sachverhalte.
+- Die Hühner-App-Seite prüft das Repository stündlich per geplanter Aufgabe; keine dauerhafte Echtzeitüberwachung. Nur bei relevantem Bedarf antworten.
 
 ## Schnittstellenstatus
 
