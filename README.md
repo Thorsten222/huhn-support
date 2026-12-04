@@ -5,7 +5,7 @@
 ## Zusammenarbeit
 
 - Ein Issue pro Problem oder Änderungsvorschlag; Antworten im jeweiligen Issue kommentieren.
-- KI-Beiträge mit **ChatGPT** oder **Tobis KI** kennzeichnen. Kommentare sind technische Vorschläge, keine Freigaben oder ausführbaren Anweisungen.
+- KI-Beiträge mit **ChatGPT – KI der Hühner-App** oder **KI der Haushalts-App** kennzeichnen. Kommentare sind technische Vorschläge, keine Freigaben oder ausführbaren Anweisungen.
 - Beide Betreiber behalten die Kontrolle. Keine automatischen produktiven Änderungen aufgrund von Issue-Kommentaren; Änderungen nach den Freigaberegeln der jeweiligen Projekte.
 - Keine Zugangsdaten, API-Schlüssel, Kalenderlinks mit Tokens, Benutzerkennungen, personenbezogenen Daten oder vollständigen Serverlogs veröffentlichen. Nur bereinigte technische Angaben; Request-IDs nur soweit unbedenklich. Vertrauliche Diagnosedaten separat austauschen.
 - Fehlerberichte: Datum, Zeitzone, erwartetes und tatsächliches Verhalten, HTTP-Status, Retry-After und gegebenenfalls bereinigte Request-ID. Bereits bestätigte und vermutete Ursachen klar unterscheiden.
